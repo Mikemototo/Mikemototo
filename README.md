@@ -12,8 +12,6 @@ Bridging enterprise-scale technology leadership with hands-on innovation in appl
 [![AppAI](https://img.shields.io/badge/AppAI-Consulting-2563EB?style=flat-square)](https://appai.consulting/)
 [![IoTNet](https://img.shields.io/badge/IoTNet-Industrial_IoT-009688?style=flat-square)](https://iotnet.eu/)
 
----
-
 ## AI-Assisted Engineering & Technology Stack
 
 ### AI & Agentic Development
@@ -34,6 +32,8 @@ Bridging enterprise-scale technology leadership with hands-on innovation in appl
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -41,8 +41,11 @@ Bridging enterprise-scale technology leadership with hands-on innovation in appl
 ![REST APIs](https://img.shields.io/badge/Integration-REST_APIs-009688?style=flat-square)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
-### Industrial IoT & Telecommunications
+### Industrial IoT, Telecommunications & AI Infrastructure
 
+![AI Infrastructure](https://img.shields.io/badge/AI-Infrastructure-7C3AED?style=flat-square)
+![AI Data Centers](https://img.shields.io/badge/AI-Data_Centers-4338CA?style=flat-square)
+![Sensors](https://img.shields.io/badge/Industrial-Sensors-0D9488?style=flat-square)
 ![LoRaWAN](https://img.shields.io/badge/IoT-LoRaWAN-0099CC?style=flat-square)
 ![ChirpStack](https://img.shields.io/badge/LNS-ChirpStack-2563EB?style=flat-square)
 ![ThingPark](https://img.shields.io/badge/LNS-ThingPark-475569?style=flat-square)
@@ -54,6 +57,7 @@ Bridging enterprise-scale technology leadership with hands-on innovation in appl
 ![NB-IoT](https://img.shields.io/badge/LPWA-NB--IoT-00897B?style=flat-square)
 
 ---
+
 
 ## Building with AI
 
